@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer components {
+  .container{
+    text-align:center;
+    padding: 1.25rem
+  }
+}
